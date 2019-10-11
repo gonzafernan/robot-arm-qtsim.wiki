@@ -1,4 +1,3 @@
-# Unity: Transición básica entre escenas (*Fade In / Fade Out*)
 Todo el procedimiento aquí detallado se encuentra mucho mejor explicado y en un formato más práctico, en el video de Brackeys [How to Fade Between Scenes in Unity](https://www.youtube.com/watch?v=Oadq-IrOazg).
 
 Para comenzar, es necesario tener cargadas las diferentes escenas en *Build Settings*: *File* -> *Build Settings* -> *Add Open Scenes*.
